@@ -1,6 +1,7 @@
 # Print Statement
 print("Hello World!")
 print("I am Software Developer")
+print("Artificial Intelligence")
 print("Lets learn python")
 print("Lets learn Java")
 print("Python is a amazing language")
