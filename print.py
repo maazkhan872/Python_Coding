@@ -2,6 +2,7 @@
 print("Hello World!")
 print("I am Software Developer")
 print("Lets learn python")
+print("Lets learn Java")
 print("Python is a amazing language")
 
 # End Statement
