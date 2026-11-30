@@ -54,10 +54,10 @@ num1 = int(input("Enter first number: "))
 num2 = int(input("Enter second number: "))
 
 if num1 > num2:
-    print("First number is greater")
+    print("First number is greater than second")
 
 elif num2 > num1:
-    print("Second number is greater")
+    print("Second number is greater than first")
 
 else:
     print("Both numbers are equal")
