@@ -42,4 +42,9 @@ varibale_2 = 7
 variable_3 = variable_1 + variable_2
 print(variable_3)
 
+variable_1 = 9
+varibale_2 = 7
+variable_3 = variable_1 - variable_2
+print(variable_3)
+
 
