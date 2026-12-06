@@ -63,8 +63,13 @@ print(numbers[:3])   # [10, 20, 30]
 print(numbers[2:])   # [30, 40, 50]
 print(numbers[::-1]) # Reverse list
 
-# Reverse Alternate Elements
+# Find Middle Three Elements
 numbers = [10, 20, 30, 40, 50, 60, 70]
 middle = len(numbers) 
 result = numbers[middle - 1: middle + 2]
+print(result)
+
+# Reverse Alternate Elements
+numbers = [10, 20, 30, 40, 50, 60, 70, 80]
+result = numbers[::-2]
 print(result)
