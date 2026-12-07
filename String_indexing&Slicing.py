@@ -73,3 +73,11 @@ print(result)
 numbers = [10, 20, 30, 40, 50, 60, 70, 80]
 result = numbers[::-2]
 print(result)
+
+# Extract First and Last 3 Elements
+numbers = [10, 20, 30, 40, 50, 60, 70, 80, 90]
+
+first_three = numbers[:3]
+last_three = numbers[-3:]
+print("First three:", first_three)
+print("Last three:", last_three)
