@@ -81,3 +81,17 @@ first_three = numbers[:3]
 last_three = numbers[-3:]
 print("First three:", first_three)
 print("Last three:", last_three)
+
+#
+name = "PROGRAMMING"
+
+reversed_name = name[::-1]
+print(reversed_name)
+
+# Rotate List by 2 Positions
+numbers = [10, 20, 30, 40, 50, 60]
+
+rotated_list = numbers[-2:] + numbers[:-2]
+
+print("Original List:", numbers)
+print("Rotated List:", rotated_list)
