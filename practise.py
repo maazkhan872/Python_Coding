@@ -74,5 +74,6 @@ print("Monthly saving:", saving)
 math = 80
 english = 70
 python = 90
-total = math + english + python
+java = 75
+total = math + english + python + java
 print("Total marks:", total)
