@@ -1,10 +1,12 @@
 # Name, age aur city variables 
 name = "Ali"
+subname = "Khan"
 age = 20
 city = "Karachi"
 print("Name:", name)
 print("Age:", age)
 print("City:", city)
+print("subname:", subname)
 
 # Welcome message 
 message = "Welcome to Agentic AI"
