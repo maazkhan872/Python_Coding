@@ -48,3 +48,11 @@ variable_3 = variable_1 - variable_2
 print(variable_3)
 
 
+variable_1 = 3
+varibale_2 = 2
+variable_3 = variable_1 * variable_2
+print(variable_3)
+
+
+
+
