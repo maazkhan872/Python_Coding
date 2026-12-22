@@ -3,10 +3,12 @@ name = "Ali"
 subname = "Khan"
 age = 20
 city = "Karachi"
+salary = 100000
 print("Name:", name)
 print("Age:", age)
 print("City:", city)
 print("subname:", subname)
+print("Salary:",salary)
 
 # Welcome message 
 message = "Welcome to Agentic AI"
