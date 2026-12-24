@@ -75,5 +75,19 @@ print("Values:", a, b, c)
 print("PI:", PI)
 
 
+# String to integer
+number = "100"
+converted_number = int(number)
+
+# Integer to float
+price = float(250)
+
+# Integer to string
+age = str(23)
+
+print(converted_number, type(converted_number))
+print(price, type(price))
+print(age, type(age))
+
 
 
