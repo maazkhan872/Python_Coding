@@ -54,5 +54,26 @@ variable_3 = variable_1 * variable_2
 print(variable_3)
 
 
+# Variable declaration
+name = "Maaz"
+age = 23
+city = "Karachi"
+
+# Multiple assignment
+a, b, c = 10, 20, 30
+
+# Updating variables
+age = age + 1
+
+# Constants 
+PI = 3.14159
+
+print("Name:", name)
+print("Age:", age)
+print("City:", city)
+print("Values:", a, b, c)
+print("PI:", PI)
+
+
 
 
