@@ -5,6 +5,7 @@ print("Artificial Intelligence")
 print("Lets learn python")
 print("Lets learn Java")
 print("Python is a amazing language")
+print("Java used world wide")
 
 # End Statement
 print("Hello World!", end=" ")
