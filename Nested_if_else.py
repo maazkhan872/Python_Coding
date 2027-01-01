@@ -96,3 +96,7 @@ if age >= 18:
 
 else:
     print("Age Requirement Not Met")
+
+# Print Even Numbers
+for num in range(2, 21, 2):
+    print(num)
