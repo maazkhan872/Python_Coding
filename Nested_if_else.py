@@ -100,3 +100,11 @@ else:
 # Print Even Numbers
 for num in range(2, 21, 2):
     print(num)
+
+# Calculate Sum of Numbers
+total = 0
+
+for num in range(1, 11):
+    total += num
+
+print("Sum:", total)
